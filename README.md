@@ -340,6 +340,7 @@ Then open:
 | **http://localhost:8080/docs** | 📘 API docs (Swagger) |
 
 Vercel Deployment Credentials
+| :--- | :--- |
 | Username | alphauser|
 | Password | alphauser123 |
 
