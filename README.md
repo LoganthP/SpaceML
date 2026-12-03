@@ -339,6 +339,10 @@ Then open:
 | **http://localhost:8080/welcome** | ✨ Project tour |
 | **http://localhost:8080/docs** | 📘 API docs (Swagger) |
 
+Vercel Deployment Credentials
+| Username | alphauser|
+| Password | alphauser123 |
+
 Everyday commands:
 
 ```bash
@@ -382,11 +386,6 @@ docker compose down -v            # ⚠️ full reset: deletes all data volumes
 | :--- | :--- |
 | **http://localhost:5173** | 🎨 Dashboard (Vite, proxies `/api`) |
 | **http://localhost:8000/docs** | 📘 API docs |
-
-| Deployment | Credentials |
-| :--- | :--- |
-| Username | alphauser|
-| Password | alphauser123 |
 
 </details>
 
