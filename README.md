@@ -339,10 +339,12 @@ Then open:
 | **http://localhost:8080/welcome** | ✨ Project tour |
 | **http://localhost:8080/docs** | 📘 API docs (Swagger) |
 
-Vercel Deployment Credentials
+### Vercel Deployment Credentials
+
+| Field | Value |
 | :--- | :--- |
-| Username | alphauser|
-| Password | alphauser123 |
+| **Username** | `alphauser` |
+| **Password** | `alphauser123` |
 
 Everyday commands:
 
